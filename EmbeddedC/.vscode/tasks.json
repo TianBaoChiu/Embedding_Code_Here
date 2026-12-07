@@ -1,0 +1,17 @@
+{
+    // Ctrl+Shift+B：編譯並執行「目前開著的檔案」所在的那一題（等同 mingw32-make t=<題目資料夾>）
+    // 用法：VS Code 開 EmbeddedC 這個資料夾，打開任一題的 solution.c 或 test.c，按 Ctrl+Shift+B。
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "跑這一題的測試",
+            "type": "process",
+            "command": "mingw32-make",
+            "args": ["t=${relativeFileDirname}"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "always", "clear": true },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
