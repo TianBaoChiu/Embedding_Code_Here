@@ -3,16 +3,37 @@
 size_t my_strlen(const char *s)
 {
     /* TODO: 用指標走到 '\0'，回傳走過的字元數（不含 '\0'）。 */
-    (void)s;
+    size_t count = 0;
 
-    return 0U;
+    while(1)
+    {
+        if(*s == '\0')
+            break;
+
+        count ++;
+        s++;
+    }
+
+
+
+    return count;
 }
 
 char *my_strcpy(char *dst, const char *src)
 {
     /* TODO: 把 src 連同 '\0' 複製到 dst，回傳 dst 一開始的位址。 */
-    (void)dst;
-    (void)src;
+    char *p = dst;
 
-    return NULL;
+    while(1)
+    {
+        if(*src == '\0')
+        {
+            *dst = *src;
+            break;
+        }
+        *dst = *src;
+        dst++;
+        src++;
+    }
+    return p;
 }
