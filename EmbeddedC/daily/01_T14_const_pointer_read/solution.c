@@ -1,6 +1,5 @@
 #include "solution.h"
 
-/* TODO */
 const int answers[6] = {
     BOTH_OK, /* 0: int *p              */
     ONLY_PTR, /* 1: const int *p        */
